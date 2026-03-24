@@ -1,0 +1,336 @@
+
+
+1. How to reverse a String?
+
+public void reverse_String_Using_StringBullder() {
+	String s = "Hello World";
+	String sb = new StringBuilder(s).reverse().toString();
+	System.out.println(sb);
+	}
+	
+public void reverse_String_Using_loop() {
+	String s = "Hello World";
+	char [] ch = s.toCharArray();
+	
+	StringBuffer bf = new StringBuffer();
+	for(int i = ch.length -1; i >=0; i--) {
+		bf.append(ch[i]);
+	}
+	System.out.println(bf);
+	}
+
+2. How to Swap Two Number?
+
+public void swapTwoNumbersWithTemp() {
+	int i = 10;
+	int j = 20;
+		
+	int temp = i;
+	i = j;
+	j = temp;
+
+	System.out.println("Given i = 10 now i is "+i);
+	System.out.println("Given j = 20 new j is "+j);
+	}
+	
+public void swapTwoNumbersWithoutTemp() {
+	int i = 10;
+	int j = 20;
+		
+	i = i+j;
+	j = i-j;
+	i = i-j;
+		
+	System.out.println("Given i = 10 now i is "+i);
+	System.out.println("Given j = 20 new j is "+j);
+	}
+	
+3. Hoe to Sum of Digits?
+
+public void SumOfDigits() {
+	int i = 1234;
+	int result = 0;
+	while(i !=0) {
+		result += i%10;
+		i = i/10;
+	}
+	System.out.println(result);
+	}
+	
+4. How to Find Even or Odd Number?
+
+public void evenOddNumber() {
+	int i = 15;
+		
+	if (i%2 ==0) {
+		System.out.println("i is Even Number");
+	} else {
+		System.out.println("i is Odd Number");
+	}}
+	
+5. How to find Prime Number?
+
+public void primeNumber() {
+	int num = 15;
+        boolean isPrime = num > 1;
+
+        if (isPrime){
+            for (int i = 2; i < num; i++) {
+                if (num % i == 0) {
+                    isPrime = false;
+                    break;
+          }
+         }
+        }
+	if (isPrime)
+            System.out.println("Prime Number");
+        else
+            System.out.println("Not a Prime Number");
+	}
+	
+6. How to find Factorial Number?
+
+public void factorial() {
+	int n = 10;
+	long result = 1;
+		
+	for(int i =1; i <=n; i++) {
+		result *= i;
+	}
+	System.out.println(result);
+	}
+	
+7. How to find Even and Odd Number for Array?
+
+public void evenOddFromArray() {
+	int [] array = {10, 15, 20,25, 30};
+		
+	for (int i : array) {
+		if (i%2 ==0) {
+	System.out.println("Even number : " + i + " ");
+	} else {
+	System.out.println("Odd number : " + i + " ");
+	}
+	}
+	}
+	
+8. How to find Duplicated Number in array?
+
+public void FindDuplicate() {
+	int [] array = {10, 15, 20,25, 30, 10};
+		
+	for (int i = 0; i < array.length; i++) {
+	for (int j = i+1; j < array.length; j++) {
+		if(array[i]==array[j]) {
+		System.out.println(array[i]);
+	}
+	}
+	}
+	}
+
+9. How to Remove Duplicate number?
+
+public static void removeDuplicate() {
+	int a [] = {10,10,20,30,20,30,40,50,60,70,80,80,90};
+	
+	List<Integer> arrayList = new ArrayList<Integer>();
+	for(int i = 0; i<a.length; i++) {
+  	if (!arrayList.contains(a[i])) {
+    	arrayList.add(a[i]);
+   	}
+  	}
+  	System.out.println(arrayList);
+ 	}
+	
+10. How to find Minimum Number in Array?
+ 
+public void FindMinimumValue() {
+		
+	int [] array = {10, 15, 20,25, 30, 10};
+	int minimum = array[0];
+	for (int i = 0; i < array.length; i++) {
+	if(minimum > array[i]) {
+		minimum = array[i];
+	}
+	}
+	System.out.println(minimum);
+	}
+	
+11. How to find Max Number in Array?
+ 
+public void FindMaxValue() {
+		
+	int [] array = {10, 15, 20,25, 30, 10};
+	int max = array[0];
+	for (int i = 0; i < array.length; i++) {
+	if(max <array[i]) {
+		max = array[i];
+	}
+	}
+	System.out.println(max);
+	}
+
+12. How to get Second highest number?
+
+public static void secondHighestNumber() { 
+	int a [] = {10,20,30,40,50,60,70,80,90};
+ 	int h;
+  	int sh;
+
+	if (a[0]>a[1]) {
+   	h = a[0];
+   	sh = a[1];
+  	}else {
+  	 h = a[1];
+   	sh = a[0];
+  	}
+
+	for (int i = 2; i <a.length; i++) {
+	if ((a[i]<=h) && a[i]>=sh) {
+    	sh = a[i];
+   	}
+
+   	if (a[i]>h) {
+    	sh = h;
+    	h= a[i];
+   	}
+  	}
+  	System.out.println(sh);
+ 	}
+
+13. How to check both Array are equal?
+
+public void CheckArraysEquals() {
+	int [] array1 = {10, 15, 20,25, 30, 10};
+	int [] array2 = {10, 15, 20,25, 30, 10};
+		
+	System.out.println(Arrays.equals(array1, array2));
+	}
+	
+14. How to find Sum of arrays value?
+	
+public void SumOfArray () {
+	int [] array1 = {10, 15, 20,25, 30, 10};
+	int sum = 0;
+	for (int i = 0; i < array1.length; i++) {
+		sum+= array1[i];
+	}
+	System.out.println(sum);
+	}
+	
+15. How to find String Palindrome?
+
+public void Palindrome () {
+	String s = "madam";
+	boolean b = true;
+		
+	for(int i =0; i <s.length()/2; i++) {
+	if(s.charAt(i) != s.charAt(s.length()-1-i)) {
+		b = false;
+		break;
+	}
+	}
+		if(b)
+			System.out.println("Palindrome");
+		else System.out.println(" Not Palindrome");
+	}
+
+16. How to find Number Palindrome?
+	
+public void NumberPalindrome() {
+	int num = 1234321;
+	int original  = num;
+	int rev = 0;
+		
+	while(num !=0) {
+	int last = num%10;
+	rev = rev * 10 +last;
+	num = num/10;
+	}
+	System.out.println(rev);
+	if(original ==rev)
+	System.out.println("Palindrome");
+	else System.out.println(" Not Palindrome");
+	}
+	
+	
+17. How to find Fibonacci Number?
+public void FibonacciNumber() {
+	int fib = 10;
+	int a = 0;
+	int b = 1;
+		
+	for (int i = 2; i <= fib; i++) {
+	int c = a+b;
+	a = b;
+	b = c;
+	System.out.println(b);
+	}	
+	}
+18. How to Replace Space?
+
+public void replace() {
+	String str = "Hello World Java";
+	String rep = str.replaceAll(" ", "");
+	System.out.println(rep);
+	}
+
+19. How to Remove Duplicate Characters?
+
+public void removeDuplicateCharacters() {
+		
+	String s = "programming";
+		
+	LinkedHashSet<Character> set = new LinkedHashSet<Character>();
+	for (char c : s.toCharArray()) {
+	set.add(c);
+	}
+		
+	StringBuffer bf = new StringBuffer();
+	for(char c : set) {
+	bf.append(c);
+	}
+	System.out.println(bf);
+	}
+	
+	
+20. How to Count Duplicate Characters?
+	
+public void countAllDuplicateCharacters() {
+	String s = "programming";
+	Map<Character, Integer> map = new HashMap();
+		
+	for(char c : s.toCharArray()) {
+	map.put(c, map.getOrDefault(c, 0) + 1);
+	}
+		
+	for(Map.Entry<Character, Integer> entry : map.entrySet()) {
+	if(entry.getValue()>1) {
+	System.out.println(entry.getKey() + " = " + entry.getValue());
+	}
+	}	
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
